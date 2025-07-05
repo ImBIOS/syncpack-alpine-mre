@@ -1,0 +1,19 @@
+{
+  "name": "syncpack-alpine-mre",
+  "version": "1.0.0",
+  "description": "Minimal reproducible example for syncpack Alpine Linux compatibility issue",
+  "main": "index.js",
+  "scripts": {
+    "test": "syncpack lint",
+    "format": "syncpack format",
+    "fix": "syncpack fix",
+    "update": "syncpack update"
+  },
+  "devDependencies": {
+    "syncpack": "^13.0.0"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "lodash": "^4.17.21"
+  }
+}

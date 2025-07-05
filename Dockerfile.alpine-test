@@ -1,0 +1,17 @@
+# Dockerfile demonstrating syncpack Alpine compatibility issues
+FROM node:18-alpine
+
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+COPY packages/ ./packages/
+
+# Install pnpm
+RUN npm install -g pnpm
+
+# Install dependencies - this is where we expect failures
+RUN pnpm install
+
+# Run syncpack lint to demonstrate the issue
+CMD ["pnpm", "run", "test"]
